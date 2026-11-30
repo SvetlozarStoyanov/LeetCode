@@ -227,6 +227,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Intersection of Two Arrays 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Valid Perfect Square", "Valid Perfect Square\Valid Perfect Square.csproj", "{8A85656E-2774-4C66-81D7-92160846DDE1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stone Removal Game", "Stone Removal Game\Stone Removal Game.csproj", "{DCFA25C0-684F-465E-AD56-6A0F24180F81}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -681,6 +683,10 @@ Global
 		{8A85656E-2774-4C66-81D7-92160846DDE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8A85656E-2774-4C66-81D7-92160846DDE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8A85656E-2774-4C66-81D7-92160846DDE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCFA25C0-684F-465E-AD56-6A0F24180F81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCFA25C0-684F-465E-AD56-6A0F24180F81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCFA25C0-684F-465E-AD56-6A0F24180F81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCFA25C0-684F-465E-AD56-6A0F24180F81}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
