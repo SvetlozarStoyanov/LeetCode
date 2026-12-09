@@ -231,6 +231,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stone Removal Game", "Stone
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Guess Number Higher or Lower", "Guess Number Higher or Lower\Guess Number Higher or Lower.csproj", "{A3974EAF-DE67-40A2-842F-4C370ADD111B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ransom Note", "Ransom Note\Ransom Note.csproj", "{F1932D5D-2FFA-4359-89E3-91F0FD00B3CE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -693,6 +695,10 @@ Global
 		{A3974EAF-DE67-40A2-842F-4C370ADD111B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A3974EAF-DE67-40A2-842F-4C370ADD111B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A3974EAF-DE67-40A2-842F-4C370ADD111B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1932D5D-2FFA-4359-89E3-91F0FD00B3CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1932D5D-2FFA-4359-89E3-91F0FD00B3CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1932D5D-2FFA-4359-89E3-91F0FD00B3CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1932D5D-2FFA-4359-89E3-91F0FD00B3CE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
