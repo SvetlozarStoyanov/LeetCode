@@ -239,6 +239,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Find the Difference", "Find
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Is Subsequence", "Is Subsequence\Is Subsequence.csproj", "{706366A0-70F8-41DA-9C43-C7843CDC295B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First Unique Character in a String", "First Unique Character in a String\First Unique Character in a String.csproj", "{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -717,6 +719,10 @@ Global
 		{706366A0-70F8-41DA-9C43-C7843CDC295B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{706366A0-70F8-41DA-9C43-C7843CDC295B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{706366A0-70F8-41DA-9C43-C7843CDC295B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
