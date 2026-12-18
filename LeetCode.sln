@@ -241,6 +241,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Is Subsequence", "Is Subseq
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "First Unique Character in a String", "First Unique Character in a String\First Unique Character in a String.csproj", "{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sum of Left Leaves", "Sum of Left Leaves\Sum of Left Leaves.csproj", "{C3A827F6-DD2B-4AD5-A7C9-EABE4A145D75}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -723,6 +725,10 @@ Global
 		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{66AC2F48-409D-4A40-BCD8-A1B93A12CDE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3A827F6-DD2B-4AD5-A7C9-EABE4A145D75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3A827F6-DD2B-4AD5-A7C9-EABE4A145D75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3A827F6-DD2B-4AD5-A7C9-EABE4A145D75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3A827F6-DD2B-4AD5-A7C9-EABE4A145D75}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
